@@ -1,9 +1,10 @@
 <html>
     <body>
         <% for(const alum of data){ %>
-            <p><%= alum.FirstName %> <%= alum.LastName %></p>
+            <h2><%= alum.FirstName %> <%= alum.LastName %></h2>
             <p>Graduated <%= alum.GradYear %></p>
             <p><%= alum.Email %></p>
+            <br>
         <%}%>
     </body>
 </html>
